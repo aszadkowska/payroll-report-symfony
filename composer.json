@@ -12,13 +12,16 @@
         "doctrine/doctrine-bundle": "^2",
         "doctrine/doctrine-migrations-bundle": "^3",
         "doctrine/orm": "^3",
+        "ramsey/uuid": "^4.9",
+        "symfony/clock": "^7.4",
         "symfony/console": "^7",
         "symfony/doctrine-messenger": "^7",
         "symfony/flex": "^2",
         "symfony/framework-bundle": "^6",
         "symfony/messenger": "^7",
         "symfony/runtime": "^7",
-        "symfony/uid": "^7",
+        "symfony/uid": "^8.0",
+        "symfony/validator": "^7.4",
         "symfony/yaml": "^7"
     },
     "config": {
@@ -53,6 +56,8 @@
     "require-dev": {
         "dama/doctrine-test-bundle": "^7",
         "symfony/dotenv": "^7",
-        "symfony/phpunit-bridge": "^7"
+        "symfony/maker-bundle": "^1.65",
+        "symfony/phpunit-bridge": "^7",
+        "symplify/easy-coding-standard": "^13.0"
     }
 }

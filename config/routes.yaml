@@ -1,1 +1,5 @@
+payroll_report:
+  path: /api/v1/payroll
+  controller: App\Controller\PayrollReportController
+  methods: [GET]
 
